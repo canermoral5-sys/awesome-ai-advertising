@@ -35,6 +35,7 @@ Tools that generate static ad creatives, product visuals, and brand imagery.
 
 AI avatars, UGC-style video ads, and generative video for paid social.
 
+- [AdPlus](https://adplus.com) - Plan, launch and optimise ad campaigns across 13 networks from one brief — with AI that writes the creative and an autopilot that tunes the spend.
 - [Arcads](https://arcads.ai) - Creates UGC-style video ads with AI actors from a text script.
 - [Captions](https://www.captions.ai) - AI video editing and talking-head video creation optimized for short-form.
 - [Creatify](https://creatify.ai) - Generates video ads and AI avatar UGC from a product URL.
